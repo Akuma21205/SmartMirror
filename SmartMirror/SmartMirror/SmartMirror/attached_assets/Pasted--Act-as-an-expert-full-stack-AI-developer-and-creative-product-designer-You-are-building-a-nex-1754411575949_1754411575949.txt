@@ -1,0 +1,38 @@
+🚨 Act as an expert full-stack AI developer and creative product designer.
+
+You are building a next-generation AI product called **DocuVerse AI** that can revolutionize document digitization and understanding. It must handle any type of document (PDF, DOCX, PPT, scanned image) in *any language or script*, including *handwritten* content and *mixed-language paragraphs*.
+
+🔮 The system must:
+1. Accept uploads of PDFs, Word files, PowerPoints, scanned images (JPG/PNG), and even handwritten notes.
+2. Automatically detect and identify every language or script present (e.g., Hindi-English, Arabic-English).
+3. Apply advanced OCR using PaddleOCR or TrOCR (for handwriting) and extract **text with exact layout**, **table structures**, **headings**, **images**, **charts**, and **form fields**.
+4. Classify each block as:
+   - Heading / Subheading
+   - Paragraph
+   - Table
+   - Chart / Graph / Image
+   - Handwriting
+5. Retain the **original document’s layout structure** (columns, sections, table alignment, image placement, etc.).
+6. For images and charts, auto-generate **natural language captions** using a vision-language model (BLIP2 or Donut).
+7. Understand reading order — left-to-right, top-to-bottom, and preserve hierarchy.
+8. Convert the processed content into:
+   - 📄 Clean, human-readable **Markdown**
+   - 🧠 Fully structured **JSON** with metadata like element type, bounding box, detected language, and caption (if applicable).
+9. For charts/maps/figures: provide textual summaries and alt-text for accessibility.
+10. Include a compact UI using **Streamlit or Gradio** for easy demo:
+    - File upload area
+    - Language(s) detected summary
+    - Live preview of Markdown
+    - Download button for JSON + Markdown output
+
+🛠️ Requirements:
+- Use cutting-edge open-source models/libraries only (PaddleOCR, LayoutParser, Tesseract, langdetect, TrOCR, BLIP2, PyMuPDF, etc.)
+- Write modular, clean, production-ready Python code.
+- Optimize for speed and clarity.
+- Handle noisy inputs, rotated text, and low-resolution scans.
+
+🎁 Bonus: Make sure it's easy to extend the system to add translation, audio narration, or semantic search in future.
+
+🎯 Goal: Make it feel like the user just uploaded a document into ChatGPT’s brain and got back a *perfectly structured, multilingual, layout-aware breakdown* in natural language and structured format.
+
+👑 This project should be good enough to win a national-level AI hackathon. Blow the judges’ minds. Be bold, elegant, and futuristic. Go!
